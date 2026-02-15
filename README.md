@@ -1,0 +1,1 @@
+# Tech Platform Accountability\n\nTech Platform Accountability - Evidence-based systemic critique.\n\nKeywords: tech, platform, accountability\n\nView full investigation: https://ai-labor-truth.manus.space
